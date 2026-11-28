@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/react-todo-state-lab/static/css/main.9f221921.css",
+    "main.js": "/react-todo-state-lab/static/js/main.7f956212.js",
+    "static/media/Alexandria-Bold.ttf": "/react-todo-state-lab/static/media/Alexandria-Bold.0cf36a1f1e325bcf6dcf.ttf",
+    "static/media/Alexandria-Black.ttf": "/react-todo-state-lab/static/media/Alexandria-Black.6ae708e765675e6b0e46.ttf",
+    "static/media/Alexandria-Light.ttf": "/react-todo-state-lab/static/media/Alexandria-Light.38ea9ca48ff224061348.ttf",
+    "static/media/Alexandria-Regular.ttf": "/react-todo-state-lab/static/media/Alexandria-Regular.4535b8eea67a5b9234dc.ttf",
+    "index.html": "/react-todo-state-lab/index.html",
+    "main.9f221921.css.map": "/react-todo-state-lab/static/css/main.9f221921.css.map",
+    "main.7f956212.js.map": "/react-todo-state-lab/static/js/main.7f956212.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9f221921.css",
+    "static/js/main.7f956212.js"
+  ]
+}
