@@ -10,13 +10,13 @@ React Todo State Lab is a task management application that supports creating, re
 
 ## Technologies Used
 
-| Technology | Role |
-| :--- | :--- |
-| React.js | Core UI library for building the interface |
-| React Hooks | Local state and component logic (`useState`, `useReducer`, `useContext`, `useMemo` where applicable) |
-| Context API | Sharing state across components without prop drilling (`TodosContexts.js`, `SnackContext.js`) |
-| Reducers | Structured state updates for to-do items (`TodosReducer.js`) |
-| Material UI (MUI) | UI components and feedback elements, including the snackbar notification |
+| Technology        | Role                                                                                                 |
+| :---------------- | :--------------------------------------------------------------------------------------------------- |
+| React.js          | Core UI library for building the interface                                                           |
+| React Hooks       | Local state and component logic (`useState`, `useReducer`, `useContext`, `useMemo` where applicable) |
+| Context API       | Sharing state across components without prop drilling (`TodosContexts.js`, `SnackContext.js`)        |
+| Reducers          | Structured state updates for to-do items (`TodosReducer.js`)                                         |
+| Material UI (MUI) | UI components and feedback elements, including the snackbar notification                             |
 
 > **Note:** Redux and React Router are not listed here because they are not represented in the provided `src/` structure. Add them only if they are confirmed in `package.json` and the source code.
 
@@ -29,6 +29,24 @@ React Todo State Lab is a task management application that supports creating, re
 - Building reusable UI components with Material UI.
 - Displaying user feedback through a snackbar component (`MySnackBar.js`).
 - Implementing CRUD operations across `Todo.js` and `TodoList.js`.
+
+## Screenshots
+
+### Main to-do list
+
+![Main to-do list](docs/screenshots/main-list.png)
+
+### Add or edit a task
+
+![Add or edit a task](docs/screenshots/add-edit.png)
+
+### Snackbar feedback
+
+![Snackbar feedback](docs/screenshots/snackbar.png)
+
+### Uncompleted tasks
+
+![Uncompleted tasks](docs/screenshots/uncompleted-tasks.png)
 
 ## Getting Started
 
@@ -47,3 +65,4 @@ cd react-todo-state-lab
 
 # Install dependencies
 npm install
+```
