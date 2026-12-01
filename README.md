@@ -36,18 +36,6 @@ React Todo State Lab is a task management application that supports creating, re
 
 ![Main to-do list](docs/screenshots/main-list.png)
 
-### Add or edit a task
-
-![Add or edit a task](docs/screenshots/add-edit.png)
-
-### Snackbar feedback
-
-![Snackbar feedback](docs/screenshots/snackbar.png)
-
-### Uncompleted tasks
-
-![Uncompleted tasks](docs/screenshots/uncompleted-tasks.png)
-
 ## Getting Started
 
 ### Prerequisites
