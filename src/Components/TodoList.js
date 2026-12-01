@@ -159,9 +159,7 @@ export default function TodoList() {
           aria-describedby="alert-dialog-description"
           role="alertdialog"
         >
-          <DialogTitle id="alert-dialog-title">
-            هل انت متأكد من رغبتك في حذف المهمة؟
-          </DialogTitle>
+          <DialogTitle id="alert-dialog-title">هل انت متأكد من رغبتك في حذف المهمة؟</DialogTitle>
 
           <DialogContent>
             <DialogContentText id="alert-dialog-description">
@@ -252,12 +250,24 @@ export default function TodoList() {
       {ShowModulDialogForDeleted()}
       {ShowModulDialogForUpdated()}
       <Container maxWidth="sm">
-        <Card key={todosToBeRender.id} sx={{ minWidth: 275 }}>
+        <Card
+          key={todosToBeRender.id}
+          sx={{
+            minWidth: 275,
+            backgroundColor: 'rgba(30, 41, 59, 0.7)', // رمادي مزرق شفاف
+            backdropFilter: 'blur(10px)', // تأثير الزجاج
+            color: '#ffffff',
+            borderRadius: '16px',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            boxShadow: '0px 15px 35px rgba(0, 0, 0, 0.4)',
+          }}
+        >
           <CardContent>
             {/* ═══════════ Header ═══════════ */}
-            <Typography variant="h2" style={{ fontWeight: 'bold' }}>
+            <Typography variant="h2" style={{ fontWeight: 'bold', color: '#ffffff' }}>
               مهامي
             </Typography>
+            <Divider sx={{ backgroundColor: 'rgba(255, 255, 255, 0.2)' }} />
             <Divider />
 
             {/* ═══════════ Filter Buttons ═══════════ */}
@@ -268,10 +278,17 @@ export default function TodoList() {
                 setFilter(e.target.value);
               }}
               style={{ direction: 'ltr', marginTop: '30px' }}
-              // value={alignment}
               exclusive
-              // onChange={handleAlignment}
-              aria-label="text alignment"
+              sx={{
+                '& .MuiToggleButton-root': {
+                  color: '#ffffff',
+                  borderColor: 'rgba(255, 255, 255, 0.3)',
+                },
+                '& .Mui-selected': {
+                  backgroundColor: 'rgba(255, 255, 255, 0.15) !important',
+                  color: '#4fc3f7', // لون أزرق فاتح للزر المحدد
+                },
+              }}
             >
               <ToggleButton
                 onClick={() => {
@@ -315,34 +332,37 @@ export default function TodoList() {
 
             {/* ═══════════ Add New Todo ═══════════ */}
             <Grid spacing={2} container style={{ marginTop: '20px' }}>
-              <Grid
-                size={8}
-                display="flex"
-                justifyContent={'space-around'}
-                alignItems={'center'}
-              >
+              <Grid size={8} display="flex" justifyContent={'space-around'} alignItems={'center'}>
                 <TextField
                   style={{ width: '100%' }}
                   id="outlined-basic"
                   label="عنوان المهمة"
                   variant="outlined"
                   value={TitleInput}
-                  onChange={(e) => {
-                    setTitleInput(e.target.value);
+                  onChange={(e) => setTitleInput(e.target.value)}
+                  sx={{
+                    '& .MuiInputBase-input': { color: '#ffffff' },
+                    '& .MuiInputLabel-root': { color: 'rgba(255, 255, 255, 0.6)' },
+                    '& .MuiOutlinedInput-notchedOutline': {
+                      borderColor: 'rgba(255, 255, 255, 0.2)',
+                    },
+                    '&:hover .MuiOutlinedInput-notchedOutline': {
+                      borderColor: 'rgba(255, 255, 255, 0.5)',
+                    },
+                    '& .Mui-focused .MuiOutlinedInput-notchedOutline': { borderColor: '#4fc3f7' },
                   }}
                 />
               </Grid>
 
-              <Grid
-                size={4}
-                display="flex"
-                justifyContent={'space-around'}
-                alignItems={'center'}
-              >
+              <Grid size={4} display="flex" justifyContent={'space-around'} alignItems={'center'}>
                 <Button
-                  style={{ width: '100%', height: '100%' }}
+                  style={{ width: '100%', height: '100%', fontWeight: 'bold' }}
                   variant="contained"
                   onClick={handleCreate}
+                  sx={{
+                    backgroundColor: '#0ea5e9', // أزرق سماوي يناسب الخلفية
+                    '&:hover': { backgroundColor: '#0284c7' },
+                  }}
                 >
                   اضافة
                 </Button>

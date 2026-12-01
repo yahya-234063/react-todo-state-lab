@@ -32,10 +32,11 @@ export default function Todo({ todo, onDeleteClick, onUpdateClick }) {
       <Card
         className="todocard"
         sx={{
-          minWidth: 275,
-          background: '#283593',
-          color: 'white',
-          marginTop: 5,
+          backgroundColor: 'rgba(255, 255, 255, 0.05)', // خلفية شفافة تعكس لون الخلفية الأساسي
+          border: '1px solid rgba(255, 255, 255, 0.1)', // حدود خفيفة
+          color: '#ffffff',
+          borderRadius: '12px',
+          mb: 2,
         }}
       >
         <CardContent>
@@ -48,12 +49,7 @@ export default function Todo({ todo, onDeleteClick, onUpdateClick }) {
                 {todo.details}
               </Typography>
             </Grid>
-            <Grid
-              size={4}
-              display="flex"
-              justifyContent={'space-around'}
-              alignItems={'center'}
-            >
+            <Grid size={4} display="flex" justifyContent={'space-around'} alignItems={'center'}>
               <IconButton
                 className="Icon-btn"
                 style={{
